@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Guantes ElectroMagnéticos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body class="bg-light">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Guantes ElectroMagnéticos</a>
+        </div>
+    </nav>
+
+    <header class="bg-primary text-white text-center py-5">
+        <h1 class="display-4">Guantes ElectroMagnéticos Innovadores</h1>
+        <p class="lead">La herramienta perfecta para estudiantes, técnicos y amantes de la contruccion</p>
+        <a href="#descripcion" class="btn btn-light btn-lg mt-3">Descubrir más</a>
+    </header>
+
+    <!-- Objetivo -->
+<div class="card mb-4">
+<div class="card-header bg-success text-white"><h5 class="mb-0">Objetivo del Proyecto</h5></div>
+<div class="card-body">
+<p>Diseñar y crear unos guantes capaces de facilitar el agarre de herramientas y piezas metálicas durante actividades de construcción, mecánica y electrónica.</p>
+</div>
+</div>
+
+
+<!-- Materiales -->
+<div class="card mb-4">
+<div class="card-header bg-warning text-dark"><h5 class="mb-0">Materiales y Costos</h5></div>
+<div class="card-body">
+<ul>
+<li>Guantes reforzados: $100</li>
+<li>Cobre: $10</li>
+<li>Push button de 2 terminales: $4</li>
+<li>Broche Portapila 9V: $8</li>
+<li>Pila 9V: $150</li>
+<li>Clavo: $2</li>
+</ul>
+</div>
+</div>
+
+
+<!-- Funcionamiento -->
+<div class="card mb-4">
+<div class="card-header bg-info text-white"><h5 class="mb-0">Funcionamiento</h5></div>
+<div class="card-body">
+<p>Los guantes estan estratégicamente distribuidos que permiten atraer y sostener tuercas, tornillos, brocas y piezas metálicas, reduciendo el tiempo y aumentando la eficiencia.</p>
+</div>
+</div>
+    
+    <section class="container my-5" id="descripcion">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <h2>¿Qué son los Guantes Magnéticos?</h2>
+                <p>Son guantes equipados con energia magnética integrada que permiten sostener tornillos, tuercas, puntas pequeñas y herramientas metálicas sin esfuerzo. Diseñados para ofrecer comodidad y máxima eficiencia al trabajar en espacios reducidos o en tareas que requieren precisión.</p>
+            </div>
+            <div class="col-md-6 text-center">
+                <img src="https://www.amigosafety.com/images/productos/1740088643_30433.png" width="350"class="img-fluid rounded shadow" alt="Guantes Magnéticos" />
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-white py-5" id="caracteristicas">
+        <div class="container">
+            <h2 class="text-center mb-4">Características Principales</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Imanes de Alta Potencia</h5>
+                            <p class="card-text">Capaces de sostener piezas metálicas incluso en posiciones complicadas.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Material Resistente</h5>
+                            <p class="card-text">Fabricados con tela anti desgarre y superficie antideslizante.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Diseño Cómodo</h5>
+                            <p class="card-text">Permiten movilidad completa de la mano sin perder precisión.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <footer class="bg-dark text-center text-white py-3 mt-5">
+        <p>© 2025 Guantes electroMagnéticos</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Botón flotante para abrir/cerrar chatbot -->
+<button id="chatToggleBtn" class="btn btn-primary position-fixed bottom-0 end-0 m-4 rounded-circle shadow" style="width:60px;height:60px;z-index:10000;">
+💬
+</button>
+    <!-- Chatbot Flotante -->
+<div id="chatbot" class="position-fixed bottom-0 end-0 m-4" style="width: 320px; z-index: 9999; display:none;">
+<div class="card shadow-lg">
+<div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
+<strong>Chatbot - Guantes Magnéticos</strong>
+<button class="btn btn-sm btn-light" onclick="toggleChatbot()">–</button>
+</div>
+<div class="card-body" style="max-height: 280px; overflow-y: auto;" id="chatContent">
+<p class="text-muted">Hola 👋 ¿En qué puedo ayudarte?</p>
+</div>
+<div class="p-2 border-top bg-light">
+<div class="d-flex gap-2 flex-wrap">
+<button class="btn btn-sm btn-outline-primary" onclick="sendSuggestion('¿Cómo funcionan los guantes?')">¿Cómo funcionan?</button>
+<button class="btn btn-sm btn-outline-primary" onclick="sendSuggestion('¿Qué precio tienen?')">Precio</button>
+<button class="btn btn-sm btn-outline-primary" onclick="sendSuggestion('¿En qué me ayudan?')">Beneficios</button>
+</div>
+<div class="input-group mt-2">
+<input type="text" id="chatInput" class="form-control" placeholder="Escribe un mensaje..." />
+<button class="btn btn-primary" onclick="sendMessage()">Enviar</button>
+</div>
+</div>
+</div>
+</div>
+
+
+<script>
+document.getElementById('chatToggleBtn').addEventListener('click', toggleChatbot);
+
+
+function toggleChatbot() {
+let chat = document.getElementById('chatbot');
+chat.style.display = chat.style.display === 'none' ? 'block' : 'none';
+}
+
+
+function sendSuggestion(text) {
+document.getElementById('chatInput').value = text;
+sendMessage();
+}
+
+
+function sendMessage() {
+let input = document.getElementById('chatInput');
+let message = input.value.trim();
+if (message === '') return;
+
+
+let chat = document.getElementById('chatContent');
+chat.innerHTML += `<div class='text-end'><p class='bg-primary text-white d-inline-block p-2 rounded mb-1'>${message}</p></div>`;
+
+
+let respuesta = getResponse(message.toLowerCase());
+
+
+setTimeout(() => {
+chat.innerHTML += `<div><p class='bg-light p-2 rounded mb-1'>${respuesta}</p></div>`;
+chat.scrollTop = chat.scrollHeight;
+}, 400);
+
+
+input.value = '';
+}
+
+
+function getResponse(msg) {
+if (msg.includes('funcionan'))
+return 'Los guantes electromagnéticos usan un campo magnetico integrados para sostener piezas metálicas sin esfuerzo.';
+
+
+if (msg.includes('precio'))
+return 'El precio estimado del producto es de $120 MXN, dependiendo de su composicion.';
+
+
+if (msg.includes('beneficios') || msg.includes('ayudan'))
+return 'Ayudan a evitar perder tornillos y acelerar trabajos de precisión, especialmente en mecánica y electrónica.';
+
+return 'Puedo ayudarte con funcionamiento, precio o beneficios. ¿Qué deseas saber?';
+}
+</script>
+</body>
+</html>
